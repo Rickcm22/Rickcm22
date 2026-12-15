@@ -25,7 +25,7 @@
 
 <!-- TERMINAL TYPING DINÁMICA -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1000&color=FF003C&center=true&vCenter=true&width=700&lines=%3E_CONNECTING_TO_NET_TERMINAL_GENE...;%3E_USER%3A_RICARDO_MARTINEZ_(SYN.TH);%3E_SOFTWARE_ENGINEERING_STUDENT_%40_POLITECNICO;%3E_LEVEL_4000_MEGASTRUCTURE_SAFEGUARD_ACTIVE" alt="Terminal Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1000&color=FF003C&center=true&vCenter=true&width=550&lines=%3E_CONNECTING_TO_NET_TERMINAL...;%3E_USER%3A_RICARDO_MARTINEZ_(SYN.TH);%3E_SOFTWARE_ENG_STUDENT_%40_POLI;%3E_SAFEGUARD_PROTOCOL_ACTIVE" alt="Terminal Typing" />
 </p>
 
 <!-- BADGES DE ESTADO -->
@@ -39,9 +39,9 @@
 
 ### <code>[// USER_PROFILE: WHO_AM_I]</code>
 
-Estudiante de **Ingeniería de Software** (5° Semestre @ Politécnico Grancolombiano). Orientado hacia la arquitectura de sistemas, desarrollo de aplicaciones y gestión ágil de proyectos (*Product Lead / UX*).
+Estudiante de **Ingeniería de Software** (cerrando 5° Semestre @ Politécnico Grancolombiano). Orientado hacia la arquitectura de sistemas, desarrollo de aplicaciones y gestión ágil de proyectos (*Product Lead / UX*), iniciando ahora la exploración y aprendizaje en **ciberseguridad** con miras a especializarme al terminar la carrera.
 
-Enfocado en la modularidad, principios de **Clean Code** y el diseño de interfaces visuales impactantes utilizando **Java, JavaFX, Swing y Figma**.
+Enfocado en la modularidad, principios de **Clean Code**, buenas prácticas de seguridad y el diseño de interfaces visuales impactantes utilizando **Java, JavaFX, Swing y Figma**.
 
 *"Navegando entre los niveles infinitos de la Megaestructura del desarrollo de software."*
 
@@ -75,6 +75,15 @@ Enfocado en la modularidad, principios de **Clean Code** y el diseño de interfa
   <img src="https://img.shields.io/badge/AI_Operations-000000?style=for-the-badge&logo=openai&logoColor=white" alt="AI Operations" />
 </p>
 
+<p>
+  <b>Security & Defense Path:</b><br />
+  <img src="https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=hackthebox&logoColor=FF003C" alt="Cybersecurity" />
+  <img src="https://img.shields.io/badge/OWASP_Top_10-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP Top 10" />
+  <img src="https://img.shields.io/badge/Secure_Code-000000?style=for-the-badge&logo=securityscorecard&logoColor=FF003C" alt="Secure Code" />
+  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://img.shields.io/badge/Networking-000000?style=for-the-badge&logo=cisco&logoColor=FF003C" alt="Networking" />
+</p>
+
 ---
 
 <!-- REPOSITORIOS PRINCIPALES -->
@@ -94,8 +103,9 @@ Enfocado en la modularidad, principios de **Clean Code** y el diseño de interfa
 --------------------------------------------------
 > USER: Ricardo Andrés Martínez Camacho (SYN.TH)
 > ROLE: Software Engineering Student // Product Lead
-> ENVIRONMENT: Politécnico Grancolombiano (5th Sem)
+> ENVIRONMENT: Politécnico Grancolombiano (Post-5th Sem)
 > CORE_STACK: [Java, JavaFX, Swing, Git, Figma]
+> ACTIVE_RESEARCH: [Cybersecurity Foundations -> Specialization]
 > SUB_ROUTINES: [Street Skate, Stratocaster, Graffiti ART]
 --------------------------------------------------
 [NET_SAFEGUARD: ACTIVE // LEVEL 4000]
