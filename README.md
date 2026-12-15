@@ -1,6 +1,6 @@
 <!-- CONSOLA DE ENTRADA ANIMADA (TEXTO EN MOVIMIENTO CONTINUO) -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=FF003C&center=true&vCenter=true&width=900&lines=SYN.TH+%2F%2F+NET_TERMINAL;%3E+INITIALIZING_MEGASTRUCTURE_LINK...;%3E+NET_TERMINAL_GENE_DETECTED;%3E+SAFEGUARD_LEVEL_4000_ONLINE" alt="Terminal Typing Moving Text" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=FF003C&center=true&vCenter=true&width=850&lines=SYN.TH+%2F%2F+NET_TERMINAL;%3E+INITIALIZING_MEGASTRUCTURE_LINK...;%3E+NET_TERMINAL_GENE_DETECTED;%3E+SAFEGUARD_LEVEL_4000_ONLINE" alt="Terminal Typing Moving Text" />
 </p>
 
 <!-- LÍNEA DE CÓDIGO / FLUJO BINARIO DE LA MEGAESTRUCTURA -->
@@ -15,7 +15,7 @@
 
 <!-- PANORAMA VISTA MEGAESTRUCTURA (IMAGEN DIRECTA) -->
 <p align="center">
-  <img src="./BLAME!.jpe" width="100%" alt="BLAME! Megastructure" style="border: 1px solid #FF003C;" />
+  <img src="./BLAME!.jpe" width="100%" alt="BLAME! Megastructure" />
 </p>
 
 <!-- OTRA LÍNEA LÁSER ANIMADA -->
@@ -25,14 +25,14 @@
 
 <!-- TERMINAL TYPING DINÁMICA -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=FF003C&center=true&vCenter=true&width=750&lines=%3E_CONNECTING_TO_NET_TERMINAL_GENE...;%3E_USER%3A_RICARDO_MARTINEZ_(SYN.TH);%3E_SOFTWARE_ENGINEERING_STUDENT_%40_POLITECNICO;%3E_LEVEL_4000_MEGASTRUCTURE_SAFEGUARD_ACTIVE" alt="Terminal Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1000&color=FF003C&center=true&vCenter=true&width=750&lines=%3E_CONNECTING_TO_NET_TERMINAL_GENE...;%3E_USER%3A_RICARDO_MARTINEZ_(SYN.TH);%3E_SOFTWARE_ENGINEERING_STUDENT_%40_POLITECNICO;%3E_LEVEL_4000_MEGASTRUCTURE_SAFEGUARD_ACTIVE" alt="Terminal Typing" />
 </p>
 
 <!-- BADGES DE ESTADO -->
 <p align="center">
-  <img src="https://img.shields.io/badge/SAFEGUARD-LEVEL_4000-FF003C?style=for-the-badge&labelColor=000000" />
-  <img src="https://img.shields.io/badge/NET_CONNECTION-ENCRYPTED-white?style=for-the-badge&labelColor=000000" />
-  <img src="https://img.shields.io/badge/GRAVITATIONAL_BEAM-CHARGED-FF003C?style=for-the-badge&labelColor=000000" />
+  <img src="https://img.shields.io/badge/SAFEGUARD-LEVEL_4000-FF003C?style=for-the-badge&labelColor=000000" alt="Safeguard Level 4000" />
+  <img src="https://img.shields.io/badge/NET_CONNECTION-ENCRYPTED-white?style=for-the-badge&labelColor=000000" alt="Net Connection Encrypted" />
+  <img src="https://img.shields.io/badge/GRAVITATIONAL_BEAM-CHARGED-FF003C?style=for-the-badge&labelColor=000000" alt="Gravitational Beam Charged" />
 </p>
 
 ---
@@ -58,21 +58,21 @@ Enfocado en la modularidad, principios de **Clean Code** y el diseño de interfa
 
 <p>
   <b>Core Languages & Frameworks:</b><br />
-  <img src="https://img.shields.io/badge/Java_17+-000000?style=for-the-badge&logo=openjdk&logoColor=FF003C" />
-  <img src="https://img.shields.io/badge/JavaFX-000000?style=for-the-badge&logo=java&logoColor=FF003C" />
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=FF003C" />
-  <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java_17+-000000?style=for-the-badge&logo=openjdk&logoColor=FF003C" alt="Java 17+" />
+  <img src="https://img.shields.io/badge/JavaFX-000000?style=for-the-badge&logo=java&logoColor=FF003C" alt="JavaFX" />
+  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=FF003C" alt="HTML5" />
+  <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
 <p>
   <b>Design, Tools & Methodology:</b><br />
-  <img src="https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=FF003C" />
-  <img src="https://img.shields.io/badge/Jira-000000?style=for-the-badge&logo=jira&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=FF003C" />
-  <img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scrum-000000?style=for-the-badge&logo=scrumalliance&logoColor=FF003C" />
-  <img src="https://img.shields.io/badge/AI_Operations-000000?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=FF003C" alt="Figma" />
+  <img src="https://img.shields.io/badge/Jira-000000?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=FF003C" alt="Git" />
+  <img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Scrum-000000?style=for-the-badge&logo=scrumalliance&logoColor=FF003C" alt="Scrum" />
+  <img src="https://img.shields.io/badge/AI_Operations-000000?style=for-the-badge&logo=openai&logoColor=white" alt="AI Operations" />
 </p>
 
 ---
@@ -98,4 +98,4 @@ Enfocado en la modularidad, principios de **Clean Code** y el diseño de interfa
 > CORE_STACK: [Java, JavaFX, Swing, Git, Figma]
 > SUB_ROUTINES: [Street Skate, Stratocaster, Graffiti ART]
 --------------------------------------------------
-[NET_SAFE_SAFEGUARD: ACTIVE // LEVEL 4000]
+[NET_SAFEGUARD: ACTIVE // LEVEL 4000]
