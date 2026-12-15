@@ -39,7 +39,9 @@
 
 ### <code>[// USER_PROFILE: WHO_AM_I]</code>
 
-Estudiante de **Ingeniería de Software** (cerrando 5° Semestre @ Politécnico Grancolombiano). Orientado hacia la arquitectura de sistemas, desarrollo de aplicaciones y gestión ágil de proyectos (*Product Lead / UX*), iniciando ahora la exploración y aprendizaje en **ciberseguridad** con miras a especializarme al terminar la carrera.
+Estudiante de **Ingeniería de Software** (cerrando 5° Semestre @ Politécnico Grancolombiano). Orientado hacia la arquitectura de sistemas, desarrollo de aplicaciones y gestión ágil de proyectos (*Product Lead / UX*), enfocándome en **ciberseguridad** como eje de aprendizaje desde ahora y futura especialización al terminar la carrera.
+
+Trabajo con un enfoque transparente y práctico: utilizo herramientas de **inteligencia artificial** como apoyo para iterar, analizar ideas y acelerar procesos, manteniendo siempre mi propio criterio técnico, revisión y aprendizaje directo.
 
 Enfocado en la modularidad, principios de **Clean Code**, buenas prácticas de seguridad y el diseño de interfaces visuales impactantes utilizando **Java, JavaFX, Swing y Figma**.
 
@@ -106,6 +108,7 @@ Enfocado en la modularidad, principios de **Clean Code**, buenas prácticas de s
 > ENVIRONMENT: Politécnico Grancolombiano (Post-5th Sem)
 > CORE_STACK: [Java, JavaFX, Swing, Git, Figma]
 > ACTIVE_RESEARCH: [Cybersecurity Foundations -> Specialization]
+> WORKFLOW_NOTE: [AI-Assisted // Human-Verified]
 > SUB_ROUTINES: [Street Skate, Stratocaster, Graffiti ART]
 --------------------------------------------------
 [NET_SAFEGUARD: ACTIVE // LEVEL 4000]
