@@ -39,11 +39,11 @@
 
 ### <code>[// USER_PROFILE: WHO_AM_I]</code>
 
-Estudiante de **Ingeniería de Software** (cerrando 5° Semestre @ Politécnico Grancolombiano). Orientado hacia la arquitectura de sistemas, desarrollo de aplicaciones y gestión ágil de proyectos (*Product Lead / UX*), enfocándome en **ciberseguridad** como eje de aprendizaje desde ahora y futura especialización al terminar la carrera.
+Estudiante de **Ingeniería de Software** (cerrando 5° Semestre @ Politécnico Grancolombiano), iniciando ahora la exploración y aprendizaje en **ciberseguridad** con miras a especializarme al terminar la carrera, apoyándome en mis bases de sistemas y desarrollo de aplicaciones.
 
 Trabajo con un enfoque transparente y práctico: utilizo herramientas de **inteligencia artificial** como apoyo para iterar, analizar ideas y acelerar procesos, manteniendo siempre mi propio criterio técnico, revisión y aprendizaje directo.
 
-Enfocado en la modularidad, principios de **Clean Code**, buenas prácticas de seguridad y el diseño de interfaces visuales impactantes utilizando **Java, JavaFX, Swing y Figma**.
+Enfocado en la modularidad, principios de **Clean Code**, buenas prácticas de seguridad y la comprensión de cómo funcionan y se protegen los sistemas utilizando **Java, JavaFX, Swing y Figma**.
 
 *"Navegando entre los niveles infinitos de la Megaestructura del desarrollo de software."*
 
@@ -104,7 +104,7 @@ Enfocado en la modularidad, principios de **Clean Code**, buenas prácticas de s
 [SYSTEM_STATUS: ONLINE]
 --------------------------------------------------
 > USER: Ricardo Andrés Martínez Camacho (SYN.TH)
-> ROLE: Software Engineering Student // Product Lead
+> ROLE: Software Eng Student // Cybersecurity Path
 > ENVIRONMENT: Politécnico Grancolombiano (Post-5th Sem)
 > CORE_STACK: [Java, JavaFX, Swing, Git, Figma]
 > ACTIVE_RESEARCH: [Cybersecurity Foundations -> Specialization]
